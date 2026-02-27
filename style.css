@@ -1,0 +1,290 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f4f6f9, #e8f5e9);
+    padding-top: 100px; /* Prevent navbar overlap */
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Prevent horizontal scroll issue */
+html, body {
+    overflow-x: hidden;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li {
+    display: inline-block;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #4caf50;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.login-btn {
+    padding: 9px 20px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #2e7d32, #4caf50);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+}
+
+/* ===== FORM CONTAINER ===== */
+.container {
+    max-width: 850px;
+    width: 90%;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== INPUT FIELDS ===== */
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4caf50;
+    outline: none;
+    box-shadow: 0 0 8px rgba(76,175,80,0.3);
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #2e7d32, #4caf50);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+}
+
+.btn-primary {
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(46, 204, 113, 0.4);
+}
+
+/* ===== PRODUCT CARD ===== */
+.card {
+    background: #f1f8e9;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== GUIDELINES SECTION ===== */
+.guidelines {
+    min-height: 100vh;
+    background: #ffffff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.guidelines h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #2e7d32;
+}
+
+.blank-area {
+    width: 90%;
+    max-width: 800px;
+    height: 300px;
+    border: 2px dashed #ccc;
+    border-radius: 15px;
+    margin: 0 auto;
+    transition: 0.3s;
+}
+
+.blank-area:hover {
+    border-color: #4caf50;
+}
+
+/* ===== FLOATING GUIDE BOXES ===== */
+.guide-box-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.guide-box {
+    background: white;
+    padding: 40px 30px;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.guide-box:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+}
+
+/* ===== HOW TO USE SECTION ===== */
+.how-to-use {
+    padding: 60px 8% 80px;
+    background:linear-gradient(135deg, #f4fdf6, #e0f7e9);
+    text-align: center;
+}
+
+.how-to-use h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #27ae60;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.step-item {
+    width: 220px;
+}
+
+.step-circle {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #3eb06d, #3ecd7a);
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.step-item p {
+    font-size: 15px;
+    color: #615c5c;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; 
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    .guide-box {
+        width: 90%;
+    }
+
+    .steps-container {
+        gap: 40px;
+    }
+}
